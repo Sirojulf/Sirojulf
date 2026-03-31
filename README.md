@@ -23,9 +23,6 @@ I'm **Muhammad Sirojul Fuad**, a  Informatics student at **Telkom University**.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sirojulf&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sirojulf&layout=compact&theme=tokyonight)
 
 ## 🌐 Social Media Links
 - Linkedin: [linkedin.com/in/muhammad-sirojul-fuad](https://www.linkedin.com/in/muhammad-sirojul-fuad)
